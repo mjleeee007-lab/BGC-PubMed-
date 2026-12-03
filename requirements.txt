@@ -1,3 +1,14 @@
-# 필요한 파이썬 패키지를 한 줄에 하나씩 씁니다. 예:
-# pandas
-# matplotlib
+# BGC_Literature_Search.ipynb 실행에 필요한 패키지
+# Google Colab에서 노트북을 열고 1단계부터 순서대로 실행하세요.
+# 3단계에서 BGC, 화합물, 등록 생물종 세 열이 있는 CSV를 업로드하세요.
+
+# 표 작성 및 근거 문장 선택
+pandas        # 3단계 입력 CSV 읽기, 9단계 비교표 작성, 12단계 결과 CSV 저장
+scikit-learn  # 8단계 TF-IDF와 코사인 유사도로 근거 후보 문장 선택
+ipython       # 후보 목록, PubMed 검색 결과, 최종 비교표를 노트북에 표시
+
+# 파이썬 표준 라이브러리 및 Colab 제공 기능
+# 5~6단계: urllib로 PubMed를 조회하고 xml.etree.ElementTree로 검색 결과와 초록을 읽습니다.
+# 7~8단계: re로 화합물명이 등장하는 문장과 농도 표기(예: mg/L)를 찾습니다.
+# 3단계와 12단계: google.colab.files로 입력 CSV를 업로드하고 결과 CSV를 다운로드합니다.
+# PubMed 실시간 조회에는 인터넷 연결이 필요합니다.
